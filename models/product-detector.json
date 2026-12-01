@@ -1,0 +1,8 @@
+{
+  "imgsz": 960,
+  "classes": [
+    "product"
+  ],
+  "trained_weights": "best.pt",
+  "confidence_threshold": 0.5
+}
